@@ -1,0 +1,10 @@
+{
+  "fps": 30,
+  "durationInFrames": 270,
+  "audio": "sample/morning-tone.wav",
+  "shots": [
+    {"id":"S01", "start":0, "end":90, "title":"Before the city wakes", "image":"sample/horizon.svg", "background":"#14243a"},
+    {"id":"S02", "start":90, "end":180, "title":"A little light returns", "image":"sample/sunrise.svg", "background":"#6e3c4b"},
+    {"id":"S03", "start":180, "end":270, "title":"Make room for a new day", "image":"sample/daybreak.svg", "background":"#c57663"}
+  ]
+}
