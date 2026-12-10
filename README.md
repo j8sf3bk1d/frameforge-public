@@ -10,6 +10,10 @@ This reference uses Codex and Remotion, with optional Midjourney and ElevenLabs
 workflows. An agent can help coordinate those tools; you bring the finished
 media into the project. You can substitute tools while keeping the same loop.
 
+[![Watch the Frameforge explainer](docs/assets/explainer-poster.jpg)](docs/assets/frameforge-explainer-v002.mp4)
+
+[Watch the 24-second explainer](docs/assets/frameforge-explainer-v002.mp4) · [How it was made](projects/frameforge-explainer/work-order.md)
+
 | Original | Revised cut (+8 frames) |
 |---|---|
 | ![First Light original preview](docs/assets/first-light-v001.gif) | ![First Light revised preview](docs/assets/first-light-v002.gif) |
@@ -35,6 +39,9 @@ not a universal schema or renderer for every kind of video.
 You need Node.js 20 or later and npm. The first Remotion render may download a
 browser. Review [Remotion's license](https://www.remotion.dev/docs/license) for
 your use; its dependencies have their own terms.
+
+To start your own repository, choose **Use this template** on GitHub and clone
+the repository you create. To try the reference directly, run:
 
 ```sh
 git clone https://github.com/j8sf3bk1d/frameforge-public.git my-video
@@ -96,5 +103,6 @@ render command targets `FirstLight` specifically.
 - [Work order and review templates](docs/video/templates.md).
 - [Optional supporting workflows](docs/workflows/README.md): coordination, security, and other project practices.
 
-Keep credentials and private media out of Git. This reference is MIT licensed;
-Remotion and any provider or media you use have separate terms.
+Keep credentials and private media out of Git. The code and documentation are
+MIT licensed; Remotion, providers, and media have separate terms. The explainer's
+[video-wall stills](public/explainer/README.md) include prior work and brands.

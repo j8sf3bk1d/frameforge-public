@@ -2,6 +2,8 @@ import React from 'react';
 import {AbsoluteFill, Audio, Composition, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import project from '../projects/first-light/timing.json';
 import captions from '../examples/captions/cues.json';
+import {Explainer} from './explainer.jsx';
+import {SocialPreview} from './social.jsx';
 
 const Film = ({shots, audio, cues = []}) => {
   const frame = useCurrentFrame();
@@ -25,5 +27,7 @@ const Film = ({shots, audio, cues = []}) => {
 
 export const Root = () => <>
   <Composition id="FirstLight" component={Film} durationInFrames={project.durationInFrames} fps={project.fps} width={1280} height={720} defaultProps={project} calculateMetadata={({props}) => ({durationInFrames: props.durationInFrames, fps: props.fps})} />
+  <Composition id="FrameforgeSocial" component={SocialPreview} durationInFrames={1} fps={30} width={1280} height={640} />
+  <Composition id="FrameforgeExplainer" component={Explainer} durationInFrames={720} fps={30} width={1280} height={720} />
   <Composition id="CaptionExample" component={Film} durationInFrames={project.durationInFrames} fps={project.fps} width={1280} height={720} defaultProps={{...project, ...captions}} />
 </>;
