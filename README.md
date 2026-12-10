@@ -10,9 +10,9 @@ This reference uses Codex and Remotion, with optional Midjourney and ElevenLabs
 workflows. An agent can help coordinate those tools; you bring the finished
 media into the project. You can substitute tools while keeping the same loop.
 
-[![Watch the Frameforge explainer](docs/assets/explainer-poster.jpg)](docs/assets/frameforge-explainer-web.mp4)
+![Frameforge explainer preview](docs/assets/frameforge-explainer-preview.gif)
 
-[Watch the 24-second explainer](docs/assets/frameforge-explainer-web.mp4) · [How it was made](projects/frameforge-explainer/work-order.md)
+The preview is silent. [Download the 24-second explainer with audio](https://github.com/j8sf3bk1d/frameforge-public/raw/refs/heads/main/docs/assets/frameforge-explainer-web.mp4) · [How it was made](projects/frameforge-explainer/work-order.md)
 
 | Original | Revised cut (+8 frames) |
 |---|---|
