@@ -5,6 +5,8 @@ editable timing record for shot cuts, caption windows and requested revisions.
 A generated transcript or beat estimate is evidence, not authoritative text or
 proof of word-level alignment.
 
+For a local speech-to-caption route, see [transcription and captions](transcription.md).
+
 ElevenLabs can produce a narration asset when the user chooses that route. Work
 from an approved script and authorized voice, respect the agreed cost and account
 scope, and save the completed audio locally before rendering. Keep keys out of

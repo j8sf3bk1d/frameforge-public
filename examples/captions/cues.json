@@ -1,0 +1,22 @@
+{
+  "cues": [
+    {
+      "id": "C001",
+      "startSeconds": 0.4,
+      "endSeconds": 2.6,
+      "text": "The city is quiet."
+    },
+    {
+      "id": "C002",
+      "startSeconds": 3.3,
+      "endSeconds": 5.6,
+      "text": "Light returns over the hills."
+    },
+    {
+      "id": "C003",
+      "startSeconds": 6.3,
+      "endSeconds": 8.6,
+      "text": "A new day begins."
+    }
+  ]
+}

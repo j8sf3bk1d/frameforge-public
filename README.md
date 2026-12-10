@@ -1,11 +1,34 @@
 # Frameforge
 
-Frameforge is a starting point for making videos with a coding agent. Give the
-agent a brief, source media, and timing notes; it can plan shots, assemble a
-composition, render a draft, and make a new version from your feedback.
+Frameforge helps you make videos with a coding agent while keeping the creative
+process easy to pick up again. A project retains its brief, source media, timing,
+review notes, and numbered renders. The agent uses that context to assemble a
+video, respond to precise editorial feedback, and produce a new version you
+can compare with the last one.
 
 This reference uses Codex and Remotion, with optional Midjourney and ElevenLabs
-workflows. You can substitute tools while keeping the same creative loop.
+workflows. An agent can help coordinate those tools; you bring the finished
+media into the project. You can substitute tools while keeping the same loop.
+
+| Original | Revised cut (+8 frames) |
+|---|---|
+| ![First Light original preview](docs/assets/first-light-v001.gif) | ![First Light revised preview](docs/assets/first-light-v002.gif) |
+
+These silent previews show the included sample; the rendered MP4 has audio.
+
+## How it fits together
+
+```text
+You + agent → brief, assets, timing, review notes → Remotion composition → MP4
+                    ↑                                            |
+                    └──────────── review and revision ────────────┘
+```
+
+The documents and project files preserve creative context; the agent writes and
+adapts Remotion code to produce the intended video. Optional services can help
+create media, but the composition reads completed local inputs. The included
+`FirstLight` composition and `timing.json` demonstrate this workflow; they are
+not a universal schema or renderer for every kind of video.
 
 ## Render the sample
 
@@ -25,6 +48,7 @@ Open `out/first-light-v001.mp4` and watch it with sound. The original sample
 uses three locally drawn scenes and a generated tone. Its shot boundaries live
 in [timing.json](projects/first-light/timing.json); the
 [work order](projects/first-light/work-order.md) explains the creative intent.
+Run `npm run studio` to explore the composition and its frames interactively.
 
 To make it your own, open the repository in Codex and try:
 
@@ -51,11 +75,23 @@ edge or time change. The sample composition supports different frame rates and
 durations through timing data; it uses a 1280×720 canvas. An agent can build
 other Remotion compositions for your footage, narration, or music.
 
+## Start another video
+
+Create a new folder under `projects/` for a work order, timing and review notes.
+Keep sensitive inputs under ignored `private/` (or `public/private/` when
+Remotion must serve them). Files under `public/` can be served by the local
+Remotion server; use trusted access and never put secrets there. Git ignores
+do not protect files already tracked. Ask the agent to adapt the sample or write a new
+composition and render entry point to suit the video's story, format and media.
+The production guides and the revision/review approach are reusable; the sample
+render command targets `FirstLight` specifically.
+
 ## Production guides
 
 - [Video production loop](docs/video/production.md): brief, shots, timing, render, review.
 - [Visual assets and Midjourney](docs/video/visual-assets.md): plan shots and return selected local media.
 - [Audio, captions, and ElevenLabs](docs/video/audio-and-timing.md): narration, music, and timing notes.
+- [Local transcription and captions](docs/video/transcription.md): make, review, and use timed cues.
 - [Render and review](docs/video/review.md): check the encoded output and record revisions.
 - [Work order and review templates](docs/video/templates.md).
 - [Optional supporting workflows](docs/workflows/README.md): coordination, security, and other project practices.

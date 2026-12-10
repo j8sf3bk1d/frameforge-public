@@ -6,3 +6,5 @@ out/
 .env
 .env.*
 !.env.example
+/private/
+/public/private/

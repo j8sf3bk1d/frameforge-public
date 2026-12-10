@@ -1,0 +1,11 @@
+1
+00:00:00,400 --> 00:00:02,600
+The city is quiet.
+
+2
+00:00:03,300 --> 00:00:05,600
+Light returns over the hills.
+
+3
+00:00:06,300 --> 00:00:08,600
+A new day begins.

@@ -17,3 +17,5 @@ creative decisions that block progress.
   continuous watch/listen answer different questions; report what was reviewed.
 - Do not commit private media, keys or project-specific secrets. Adapt the
   workflow to the user's chosen tools and creative intent.
+- Store private inputs in ignored `private/` or, for assets Remotion must serve,
+  `public/private/`. Check the Git status before sharing a project.
